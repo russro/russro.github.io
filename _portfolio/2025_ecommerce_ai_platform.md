@@ -1,12 +1,12 @@
 ---
 title: "AI Platform for an E-commerce Client"
-year: 2025
-excerpt: <b>Feb – Mar 2025</b><br>One engineer + AI agents built 4 production systems in 14 days.
+year: 2026
+excerpt: <b>Feb – Mar 2026</b><br>One engineer + AI agents built 4 production systems in 14 days.
 collection: portfolio
 published: true
 ---
 
-**Feb – Mar 2025**
+**Feb – Mar 2026**
 
 One engineer orchestrated AI agents to build 4 production systems in 14 days. All four are live and running autonomously.
 

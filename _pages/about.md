@@ -18,7 +18,7 @@ I research and build ML and agentic systems. Currently focused on:
 
 * agentic workflows and search/retrieval for clinical trial design,
 * representation learning on model zoos for sample-efficient LLM profiling and model selection (distillation detection next),
-* and production agentic systems for internal operations, plus causal inference harnesses for client-facing services, as an ML Engineer (consultant).
+* and multi-tenant agentic decision systems for adtech, where causal graphs and contextual bandits pick client-specific levers, as an ML Engineer (consultant).
 
 ---
 
