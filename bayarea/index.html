@@ -56,7 +56,7 @@ D.bart.stations.forEach(s=>L.circleMarker([s.lat,s.lon],{radius:5,color:"#000",w
 const layer=L.layerGroup().addTo(map);
 let cur="near";
 function pin(p){
- return L.circleMarker([p.lat,p.lon],{radius:p.near?10:8,color:"#fff",weight:2,fillColor:COLORS[p.group],fillOpacity:.95})
+ return L.circleMarker([p.lat,p.lon],{radius:p.near?10:8,color:"#fff",weight:2,fillColor:COLORS[p.group],fillOpacity:.95,bubblingMouseEvents:false})
   .on("click",()=>show(p));
 }
 function walk(p){return p.bart?`🚇 ${esc(p.bart)} · ~${esc(p.walk_min)} min walk (${esc(p.bart_mi)} mi)`:""}
