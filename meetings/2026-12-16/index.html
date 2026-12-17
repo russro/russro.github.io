@@ -72,14 +72,16 @@ h1{font-size:46px}h2{font-size:32px}.part h2{font-size:38px}.lead{font-size:23px
 @media(min-width:900px){.pun,.ax{font-size:16px}.pun{grid-template-columns:34px 96px minmax(0,1fr)}.pun .grid button{min-height:142px}}
 </style></head><body>
 <header><h1>Jev + reward modeling with LLMs</h1>
-<p class="lead">I had two different things I wanted to draw on the whiteboard. The first one is Jev and where you'd actually use something like that, and the second one is about reward modeling with LLMs, which isn't very related to the first. So just treat them as two separate talks.</p>
+<p class="lead">I presented two separate topics on the whiteboard.</p>
+<p><b>Jev:</b> a model that picks from a list of options you define and gives a probability for each one.</p>
+<p><b>Reward modeling with LLMs:</b> using a panel of LLMs to predict the scores papers get in peer review.</p>
 <p class="mut">Russell Ro, whiteboard talk, December 16, 2026. Tap any line with an arrow to get more detail.</p>
 <noscript><p class="nojs"><b>This is a file preview, so the buttons and sliders won't work here.</b> Open it in Safari or Chrome to use them.</p></noscript></header>
 <nav><div><a id="n1" href="#part1">Jev</a><a id="n2" href="#part2">Reward modeling with LLMs</a></div><div id="bar"></div></nav>
 <main>
 <section id="part1" class="part">
 <h2>Jev</h2>
-<p class="lead">Jev is a product from a company called TypeSafe. You give it text, and it gives you back a probability for each of the options you defined.</p>
+<p class="lead">This section covers what Jev is, how it works, and where you would use it. Jev is made by a company called TypeSafe.</p>
 
 <div class="ch two"><div class="tx"><p class="num">1</p><h2>A weird order at the drive-thru</h2>
 <p>Let's say you're at the McDonald's drive-thru and you say it in a weird way, like "hey, can I have that thing that looks like a sandwich and has a lot of patties in between?" I don't know what I'm talking about, right? There might be like a 50% chance I mean the McDouble and a 50% chance I mean the McTriple.</p>
@@ -132,7 +134,7 @@ h1{font-size:46px}h2{font-size:32px}.part h2{font-size:38px}.lead{font-size:23px
 
 <section id="part2" class="part">
 <h2>Reward modeling with LLMs</h2>
-<p class="lead">I got the idea for this one from a lab meeting a couple weeks ago where we were talking about LLMs in peer review, and it got me thinking a lot about how people are actually using them. And I'm just gonna be frank, I think peer review is stupid right now, so let me show you why.</p>
+<p class="lead">This section covers how to build a panel of LLM reviewers, fit it to real review scores, and what happens when you optimize papers against it.</p>
 
 <div class="ch two"><div class="tx"><p class="num">1</p><h2>It's Claude talking to Claude</h2>
 <p>OpenReview is all public, so you could literally scrape the reviews, the scores, and all the back and forth between the reviewers and the authors. And when I read a lot of these, I'm like, this isn't a human. These are really just bots talking to each other.</p>
