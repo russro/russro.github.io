@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- Region switcher for TikTok food maps. Deployed as russro.com/foodmaps/ ; each region is its own
+     single-file map at ../<dir>/ (built by build_html.py). Add a region = one entry in R. -->
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Food maps</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;font-family:-apple-system,system-ui,sans-serif;background:#fff}
+#top{height:calc(48px + env(safe-area-inset-top));padding:max(8px,env(safe-area-inset-top)) 10px 8px;display:flex;justify-content:center}
+#seg{display:flex;background:#eee;border-radius:20px;padding:3px}
+#seg button{border:0;background:none;border-radius:17px;padding:7px 18px;font-size:14px;color:#333}
+#seg button.on{background:#222;color:#fff}
+iframe{display:block;border:0;width:100%;height:calc(100% - 48px - env(safe-area-inset-top))}
+</style></head><body>
+<div id="top"><div id="seg"></div></div>
+<iframe id="f" title="map"></iframe>
+<script>
+const R=[["bay","Bay Area","../bayarea/"],["sd","San Diego","../sandiego/"]];
+const seg=document.getElementById("seg"),f=document.getElementById("f");
+function go(k){
+ const r=R.find(x=>x[0]===k)||R[0];
+ if(f.dataset.k!==r[0]){f.dataset.k=r[0];f.src=r[2]}
+ seg.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.k===r[0]));
+ history.replaceState(null,"","#"+r[0]);
+}
+R.forEach(([k,l])=>{const b=document.createElement("button");b.dataset.k=k;b.textContent=l;b.onclick=()=>go(k);seg.appendChild(b)});
+go(location.hash.slice(1));
+</script></body></html>
