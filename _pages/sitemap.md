@@ -10,9 +10,9 @@ author_profile: true
 A list of all the posts and pages found on the site. For you robots out there is an [XML version]({{ base_path }}/sitemap.xml) available for digesting as well.
 
 <h2>Pages</h2>
-{% for post in site.pages %}
+{% for post in site.pages %}{% if post.title and post.url != "/404.html" %}
   {% include archive-single.html %}
-{% endfor %}
+{% endif %}{% endfor %}
 
 <h2>Talks and food maps</h2>
 <ul>
