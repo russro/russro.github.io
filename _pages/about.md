@@ -24,9 +24,7 @@ I research and build ML and agentic systems. Currently focused on:
 
 ### News:
 
-*10/2026*: Our paper ["From the Zoo to the BULLPEN: Sample-Efficient LLM Profiling via Multi-Channel Model Embeddings"](https://arxiv.org/abs/2610.41375) is under review at **ICLR 2027**.
-
-*10/01/2026*: I gave a talk, ["eval ∝ d: evaluating evals before they dictate deployment decisions"](/files/eval2_2026oct01.pdf), at an AI Decisioning Working Group, a small cross-disciplinary meetup of tech professionals. [Slides (PDF)](/files/eval2_2026oct01.pdf)
+*10/2026*: Our paper ["From the Zoo to the BULLPEN: Sample-Efficient LLM Profiling via Multi-Channel Model Embeddings"](https://arxiv.org/abs/2610.41375) is on arXiv.
 
 *07/26/2026*: Our paper [RECITE: Revising Eligibility Criteria Incorporating Textual Evidence](https://dl.acm.org/doi/10.1145/3770855.3819027) was accepted to **KDD 2026** (AI4Sciences track). I presented it in Jeju in August. RECITE is a benchmark for evaluating LLMs on revising clinical trial eligibility criteria using evidence from protocol amendments.
 
@@ -34,7 +32,7 @@ I research and build ML and agentic systems. Currently focused on:
 
 ### Currently building:
 * [Evidence-guided clinical trial design](/portfolio/2025_clintrial_eligibility/): LLM pipelines and retrieval over 500K+ trials for eligibility criteria analysis and literature–trial matching, plus large-scale studies of how criteria evolve and whether trials adopt published recommendations
-* [BULLPEN](/portfolio/2026_bullpen/): multi-channel model-zoo embeddings for sample-efficient LLM profiling (under review at ICLR 2027)
+* [BULLPEN](/portfolio/2026_bullpen/): multi-channel model-zoo embeddings for sample-efficient LLM profiling ([arXiv](https://arxiv.org/abs/2610.41375))
 * [Multi-agent orchestration for industry and research](/portfolio/2025_agentic_workflow/): a framework of messaging-interfaced agents with multi-model routing and subagent deployment that runs my research operations day-to-day
 
 ### Other things I've done:
@@ -47,5 +45,12 @@ I research and build ML and agentic systems. Currently focused on:
 
 ---
 
+### Talks and lectures:
+* *12/16/2026*: [Jev + reward modeling with LLMs](/meetings/2026-12-16/), a whiteboard talk as an interactive page. Part 1: [Jev](/meetings/2026-12-16/#part1), a model that picks from a list you define. Part 2: [reward modeling](/meetings/2026-12-16/#part2), predicting peer review scores with a panel of LLMs.
+* *10/01/2026*: ["eval ∝ d: evaluating evals before they dictate deployment decisions"](/files/eval2_2026oct01.pdf) (slides), at an AI Decisioning Working Group, a small cross-disciplinary meetup of tech professionals.
+
+---
+
 ### For fun:
+* [Food maps](/foodmaps/): places I've saved in the [Bay Area](/foodmaps/#bay) and [San Diego](/foodmaps/#sd)
 * [Custom game controllers](https://github.com/russro/ccgctrl): toy wheels, toasters, and webcam pose estimation turned into Xbox gamepads and keyboard inputs (Arduino, Python, MediaPipe). Up to 4-player local multiplayer. Demoed at [Open Sauce 2026](https://opensauce.com/).

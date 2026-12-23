@@ -14,10 +14,12 @@ A list of all the posts and pages found on the site. For you robots out there is
   {% include archive-single.html %}
 {% endfor %}
 
-<h2>Posts</h2>
-{% for post in site.posts %}
-  {% include archive-single.html %}
-{% endfor %}
+<h2>Talks and food maps</h2>
+<ul>
+  <li><a href="/meetings/2026-12-16/">Jev + reward modeling with LLMs</a> (whiteboard talk, December 2026)</li>
+  <li><a href="/files/eval2_2026oct01.pdf">eval ∝ d</a> (slides, October 2026)</li>
+  <li><a href="/foodmaps/">Food maps</a>: <a href="/foodmaps/#bay">Bay Area</a>, <a href="/foodmaps/#sd">San Diego</a></li>
+</ul>
 
 {% capture written_label %}'None'{% endcapture %}
 
